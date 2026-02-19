@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#FFF8E1"
+    android:gravity="center"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:text="¡Bienvenido a Pollería Rosita!"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textAlignment="center"
+        android:textColor="@color/rojo_oscuro"
+        android:layout_marginBottom="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <ImageView
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:src="@drawable/logo"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Explora nuestro menú y disfruta del mejor sabor."
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/rojo_pollo"
+        android:layout_marginBottom="25dp"
+        android:gravity="center"/>
+
+
+    <Button
+        android:id="@+id/btnAcceder"
+        android:text="Ingresar"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#C62828"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</LinearLayout>
+

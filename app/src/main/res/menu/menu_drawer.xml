@@ -1,0 +1,30 @@
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+    <group
+        android:checkableBehavior="single">
+        <item
+            android:id="@+id/itMenu"
+            android:icon="@drawable/icon_menu"
+            android:title="Menú "/>
+        <item
+            android:id="@+id/itCarrito"
+            android:icon="@drawable/icon_carrito"
+            android:title="Carrito "/>
+        <item
+            android:id="@+id/nav_historial"
+            android:title="Historial"
+            android:icon="@drawable/icon_historial" />
+        <item
+            android:id="@+id/itPerfil"
+            android:icon="@drawable/icon_perfil"
+            android:title="Perfil "/>
+
+        <item
+            android:id="@+id/nav_logout"
+            android:title="Cerrar sesión"
+            android:icon="@drawable/icon_cerrar" />
+
+    </group>
+</menu>
